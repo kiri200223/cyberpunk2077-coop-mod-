@@ -1,0 +1,19 @@
+Character.CyberCoop_V_Male:
+  $base: Character.afterlife_merc_netrunner_ma
+  entityTemplatePath: base\characters\entities\player\player_ma_tpp.ent
+  displayName: LocKey#43497
+  isCrowd: false
+  isBumpable: false
+  affiliation: Factions.Unaffiliated
+  tags:
+    - CyberCoopBuddy
+
+Character.CyberCoop_V_Female:
+  $base: Character.afterlife_merc_netrunner_wa
+  entityTemplatePath: base\characters\entities\player\player_wa_tpp.ent
+  displayName: LocKey#43497
+  isCrowd: false
+  isBumpable: false
+  affiliation: Factions.Unaffiliated
+  tags:
+    - CyberCoopBuddy
